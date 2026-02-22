@@ -1,0 +1,54 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "House for Sale in San Martín de Porres",
+    "subtitle": "Beautiful family home in one of Lima's best areas",
+    "description": "Unique opportunity to acquire a modern and well-located property",
+    "cta": "View Details",
+    "price": "$120,000",
+    "imageAlt": "Modern house in San Martín de Porres, Lima, Peru"
+  },
+  "features": {
+    "title": "Main Features",
+    "bedrooms": "3 Bedrooms",
+    "bathrooms": "2 Bathrooms",
+    "area": "120 m²",
+    "parking": "1 Parking Space",
+    "garden": "Private Garden",
+    "security": "24/7 Security"
+  },
+  "location": {
+    "title": "Prime Location",
+    "description": "Located in one of the safest and most accessible areas of San Martín de Porres",
+    "nearby": "Nearby:",
+    "schools": "Schools",
+    "hospitals": "Hospitals",
+    "shopping": "Shopping Centers",
+    "transport": "Public Transport"
+  },
+  "contact": {
+    "title": "Interested?",
+    "subtitle": "Contact us for more information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message",
+    "placeholder": {
+      "name": "Your full name",
+      "email": "your@email.com",
+      "phone": "+51 999 999 999",
+      "message": "Tell us about your interest in the property..."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions"
+  }
+} 

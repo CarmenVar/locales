@@ -1,0 +1,54 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Casa en Venta en San Martín de Porres",
+    "subtitle": "Hermosa casa familiar en una de las mejores zonas de Lima",
+    "description": "Oportunidad única para adquirir una propiedad moderna y bien ubicada",
+    "cta": "Ver Detalles",
+    "price": "S/ 450,000",
+    "imageAlt": "Casa moderna en San Martín de Porres, Lima, Perú"
+  },
+  "features": {
+    "title": "Características Principales",
+    "bedrooms": "3 Dormitorios",
+    "bathrooms": "2 Baños",
+    "area": "120 m²",
+    "parking": "1 Estacionamiento",
+    "garden": "Jardín Privado",
+    "security": "Seguridad 24/7"
+  },
+  "location": {
+    "title": "Ubicación Privilegiada",
+    "description": "Ubicada en una de las zonas más seguras y accesibles de San Martín de Porres",
+    "nearby": "Cerca de:",
+    "schools": "Colegios",
+    "hospitals": "Hospitales",
+    "shopping": "Centros Comerciales",
+    "transport": "Transporte Público"
+  },
+  "contact": {
+    "title": "¿Interesado?",
+    "subtitle": "Contáctanos para más información",
+    "name": "Nombre",
+    "email": "Email",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "placeholder": {
+      "name": "Tu nombre completo",
+      "email": "tu@email.com",
+      "phone": "+51 999 999 999",
+      "message": "Cuéntanos sobre tu interés en la propiedad..."
+    }
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Condiciones"
+  }
+} 
